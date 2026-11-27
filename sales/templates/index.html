@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Revenue Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css.css') }}">
+</head>
+<body>
+
+<div class="all-sales">
+    <div class="revenue-card">
+        <h2>Total Revenue</h2>
+        <h1 id="revenue">Loading...</h1>
+    </div>
+    <div class="total_avg"> 
+        <h1>total avg </h1>
+        <h1 id="totalavg">loading....</h1>
+    </div>
+        <div class="profit">
+        <h2>profit</h2>
+        <h1 id="profit">Loading...</h1>
+    </div>
+    <div class="total_sale"> 
+        <h1>total_sale </h1>
+        <h1 id="total_sale">loading....</h1>
+    </div>
+</div>
+
+<div class="charts-row">
+
+    <div class="chart-container">
+        <h2>Category Wise Sales</h2>
+        <canvas id="categoryChart"></canvas>
+    </div>
+
+    <div class="line-chart-container">
+        <h2>Monthly Revenue Trend</h2>
+        <canvas id="revenueLineChart"></canvas>
+    </div>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2"></script>
+
+<script src="{{ url_for('static', filename='js.js') }}"></script>
+</body>
+</html>
